@@ -1,0 +1,72 @@
+# HIPP-RAR 工具 - Git 忽略配置文件
+# 此文件定义了在版本控制中应忽略的文件和目录
+
+# 操作系统相关文件
+*.DS_Store
+Thumbs.db
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# 编辑器相关文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Python 相关文件
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+python_env/
+
+# 构建和分发目录
+build/
+dist/
+*.egg-info/
+*.tar.gz
+*.zip
+
+# 日志文件
+*.log
+*.log.*
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+.cache/
+
+# 本地配置文件
+*.local
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE 相关文件
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 其他需要忽略的文件和目录
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
